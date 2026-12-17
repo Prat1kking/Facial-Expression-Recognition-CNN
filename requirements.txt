@@ -1,0 +1,11 @@
+Flask==3.0.3
+flask-cors==4.0.1
+streamlit==1.37.1
+opencv-python==4.10.0.84
+numpy<2.0.0
+Pillow==10.4.0
+requests==2.32.3
+plotly==5.23.0
+deepface==0.0.93
+tf-keras==2.17.0
+tensorflow>=2.16.1
